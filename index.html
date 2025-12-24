@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Public Advisors - Corporate UI Style Guide</title>
+       <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <h1>The Public Advisors - Corporate</h1>
+        <p>UI Element Styling & Corporate Style Guide</p>
+    </header>
+
+    <div class="container">
+        <!-- BUTTONS SECTION -->
+        <div class="section">
+            <h2>Button Styles</h2>
+            <h3>Primary Buttons</h3>
+            <div class="button-group">
+                <button class="btn btn-primary">Primary Button</button>
+                <button class="btn btn-secondary">Secondary Button</button>
+                <button class="btn btn-accent">Accent Button</button>
+            </div>
+
+            <h3>Action Buttons</h3>
+            <div class="button-group">
+                <button class="btn btn-success">Save Changes</button>
+                <button class="btn btn-danger">Delete</button>
+                <button class="btn btn-outline">Learn More</button>
+                <button class="btn btn-ghost">Cancel</button>
+            </div>
+
+            <h3>Button States</h3>
+            <div class="button-group">
+                <button class="btn btn-primary" disabled>Disabled Button</button>
+                <button class="btn btn-secondary">Active Button</button>
+            </div>
+        </div>
+
+        <!-- FORM ELEMENTS SECTION -->
+        <div class="section">
+            <h2>Form Elements</h2>
+            
+            <h3>Text Inputs</h3>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="fname" class="label-required">First Name</label>
+                    <input type="text" id="fname" placeholder="Enter first name">
+                    <p class="help-text">Please enter your first name</p>
+                </div>
+                <div class="form-group">
+                    <label for="lname" class="label-required">Last Name</label>
+                    <input type="text" id="lname" placeholder="Enter last name">
+                </div>
+            </div>
+
+            <h3>Email & Password</h3>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="email" class="label-required">Email Address</label>
+                    <input type="email" id="email" placeholder="example@company.com">
+                </div>
+                <div class="form-group">
+                    <label for="password" class="label-required">Password</label>
+                    <input type="password" id="password" placeholder="Enter password">
+                    <p class="help-text">Minimum 8 characters</p>
+                </div>
+            </div>
+
+            <h3>Textarea & Select</h3>
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" placeholder="Enter your message or additional information..."></textarea>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="country" class="label-required">Country</label>
+                    <select id="country">
+                        <option>Select a country</option>
+                        <option>United States</option>
+                        <option>United Kingdom</option>
+                        <option>Canada</option>
+                        <option>Australia</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="role" class="label-required">Role</label>
+                    <select id="role">
+                        <option>Select your role</option>
+                        <option>Manager</option>
+                        <option>Director</option>
+                        <option>Executive</option>
+                        <option>Consultant</option>
+                    </select>
+                </div>
+            </div>
+
+            <h3>Input States</h3>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="success-input">Success Input</label>
+                    <input type="text" id="success-input" class="input-success" value="Validation passed">
+                    <p class="help-text" style="color: var(--success-color);">✓ Input is valid</p>
+                </div>
+                <div class="form-group">
+                    <label for="error-input">Error Input</label>
+                    <input type="text" id="error-input" class="input-error" value="Invalid entry">
+                    <p class="error-text">✗ This field is required</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARDS SECTION -->
+        <div class="section">
+            <h2>Card Components</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-header">Strategy Services</div>
+                    <div class="card-body">
+                        <p>Develop comprehensive business strategies tailored to your organization's unique needs and market conditions.</p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-primary" style="width: 100%; margin: 0;">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">Consulting</div>
+                    <div class="card-body">
+                        <p>Expert advisory services to optimize operations, improve efficiency, and drive sustainable growth.</p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-secondary" style="width: 100%; margin: 0;">Get in Touch</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">Support & Training</div>
+                    <div class="card-body">
+                        <p>Comprehensive training programs and ongoing support to ensure successful implementation and adoption.</p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-accent" style="width: 100%; margin: 0;">Explore</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ALERTS SECTION -->
+        <div class="section">
+            <h2>Alert Messages</h2>
+            <div class="alerts">
+                <div class="alert alert-success">
+                    <span><strong>Success!</strong> Your changes have been saved successfully.</span>
+                    <button class="alert-close" onclick="this.parentElement.style.display='none';">&times;</button>
+                </div>
+                <div class="alert alert-info">
+                    <span><strong>Info:</strong> This action requires administrator approval.</span>
+                    <button class="alert-close" onclick="this.parentElement.style.display='none';">&times;</button>
+                </div>
+                <div class="alert alert-warning">
+                    <span><strong>Warning:</strong> Please review your data before proceeding with submission.</span>
+                    <button class="alert-close" onclick="this.parentElement.style.display='none';">&times;</button>
+                </div>
+                <div class="alert alert-danger">
+                    <span><strong>Error:</strong> An error occurred. Please try again or contact support.</span>
+                    <button class="alert-close" onclick="this.parentElement.style.display='none';">&times;</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- BADGES SECTION -->
+        <div class="section">
+            <h2>Badge Styles</h2>
+            <div class="badge-group">
+                <span class="badge badge-primary">Primary</span>
+                <span class="badge badge-secondary">Secondary</span>
+                <span class="badge badge-accent">Featured</span>
+                <span class="badge badge-success">Approved</span>
+                <span class="badge badge-warning">Pending</span>
+                <span class="badge badge-danger">Critical</span>
+            </div>
+        </div>
+
+        <!-- CHECKBOXES & RADIO SECTION -->
+        <div class="section">
+            <h2>Selection Controls</h2>
+            
+            <h3>Checkboxes</h3>
+            <div class="checkbox-group">
+                <div class="checkbox-item">
+                    <input type="checkbox" id="agree1">
+                    <label for="agree1">I agree to the terms</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="agree2">
+                    <label for="agree2">Subscribe to newsletter</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="agree3">
+                    <label for="agree3">Enable notifications</label>
+                </div>
+            </div>
+
+            <h3>Radio Buttons</h3>
+            <div class="radio-group">
+                <div class="radio-item">
+                    <input type="radio" id="option1" name="preference">
+                    <label for="option1">Option 1</label>
+                </div>
+                <div class="radio-item">
+                    <input type="radio" id="option2" name="preference">
+                    <label for="option2">Option 2</label>
+                </div>
+                <div class="radio-item">
+                    <input type="radio" id="option3" name="preference">
+                    <label for="option3">Option 3</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- TABLE SECTION -->
+        <div class="section">
+            <h2>Data Table</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Project Name</th>
+                            <th>Client</th>
+                            <th>Status</th>
+                            <th>Progress</th>
+                            <th>Due Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>UI Element Styling</td>
+                            <td>The Public Advisors</td>
+                            <td><span class="badge badge-primary">In Progress</span></td>
+                            <td>75%</td>
+                            <td>30-12-2025</td>
+                        </tr>
+                        <tr>
+                            <td>Brand Strategy</td>
+                            <td>Corporate Client</td>
+                            <td><span class="badge badge-success">Completed</span></td>
+                            <td>100%</td>
+                            <td>20-12-2025</td>
+                        </tr>
+                        <tr>
+                            <td>Marketing Campaign</td>
+                            <td>Digital Solutions</td>
+                            <td><span class="badge badge-warning">Pending</span></td>
+                            <td>45%</td>
+                            <td>15-01-2026</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+<script src="main.js"></script>
+   
+</body>
+</html>
